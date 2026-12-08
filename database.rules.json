@@ -1,0 +1,11 @@
+{
+  "rules": {
+    "items": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      "$item": {
+        ".validate": "newData.hasChildren(['text', 'uid']) && newData.child('uid').val() === auth.uid && newData.child('text').isString() && newData.child('text').val().length <= 200"
+      }
+    }
+  }
+}

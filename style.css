@@ -1,0 +1,76 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #1e2a44, #3b2a5a);
+  color: #1d1d1f;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+h1 { margin: 0 0 4px; font-size: 24px; text-align: center; }
+h2 { margin: 0; font-size: 22px; }
+h3 { margin: 24px 0 10px; font-size: 17px; }
+
+.subtitle, .muted { color: #6b6b75; font-size: 13px; text-align: center; }
+.muted { text-align: left; }
+
+.buttons { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+
+.btn {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 11px 16px;
+  font-size: 15px;
+  cursor: pointer;
+  background: #4a5bdc;
+  color: #fff;
+  transition: opacity 0.15s;
+}
+.btn:hover { opacity: 0.88; }
+.btn.github { background: #24292f; }
+.btn.google { background: #fff; color: #1d1d1f; border-color: #d0d0d7; }
+.btn.outline { background: #fff; color: #24292f; border-color: #24292f; }
+.btn.danger { background: #d64545; }
+
+.divider { display: flex; align-items: center; margin: 22px 0 14px; color: #8a8a94; font-size: 13px; }
+.divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: #e2e2e8; }
+.divider span { padding: 0 10px; }
+
+.email-form, .add-form { display: flex; flex-direction: column; gap: 10px; }
+.add-form { flex-direction: row; }
+.add-form input { flex: 1; }
+.row { display: flex; gap: 10px; }
+.row .btn { flex: 1; }
+
+input {
+  padding: 11px 12px;
+  border: 1px solid #d0d0d7;
+  border-radius: 10px;
+  font-size: 15px;
+}
+input:focus { outline: 2px solid #4a5bdc; border-color: transparent; }
+
+.hello { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
+.hello img { width: 48px; height: 48px; border-radius: 50%; }
+
+.items { list-style: none; padding: 0; margin: 14px 0 0; max-height: 300px; overflow-y: auto; }
+.items li { padding: 10px 12px; border-radius: 10px; background: #f3f3f8; margin-bottom: 8px; }
+.items .meta { display: block; font-size: 12px; color: #6b6b75; margin-top: 3px; }
+
+.message { min-height: 20px; margin: 16px 0 0; font-size: 14px; text-align: center; }
+.message.error { color: #c62828; }
+.message.ok { color: #2e7d32; }

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Авторизация через Firebase — Чистяков Артём</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Авторизация в приложении</h1>
+    <p class="subtitle">Основы информационной безопасности · Чистяков Артём · гр. 26290911/3111</p>
+
+    <!-- Блок входа (виден, пока пользователь не вошёл) -->
+    <section id="login-block">
+      <div class="buttons">
+        <button id="btn-github" class="btn github">Войти через GitHub</button>
+        <button id="btn-github-redirect" class="btn github outline">Войти через GitHub (без всплывающего окна)</button>
+        <button id="btn-google" class="btn google">Войти через Google</button>
+      </div>
+
+      <div class="divider"><span>или по почте и паролю</span></div>
+
+      <form id="email-form" class="email-form">
+        <input id="email" type="email" placeholder="Почта" autocomplete="email" required>
+        <input id="password" type="password" placeholder="Пароль (не меньше 6 символов)" autocomplete="current-password" minlength="6" required>
+        <div class="row">
+          <button type="submit" id="btn-email-login" class="btn">Войти</button>
+          <button type="button" id="btn-email-register" class="btn outline">Зарегистрироваться</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Блок пользователя (виден после входа) -->
+    <section id="user-block" hidden>
+      <div class="hello">
+        <img id="user-photo" alt="" hidden>
+        <h2 id="hello-text">Привет!</h2>
+      </div>
+      <p class="muted" id="user-info"></p>
+      <button id="btn-logout" class="btn danger">Выйти</button>
+
+      <h3>Записи из базы данных</h3>
+      <form id="add-form" class="add-form">
+        <input id="new-item" type="text" placeholder="Текст новой записи" maxlength="200" required>
+        <button type="submit" class="btn">Добавить</button>
+      </form>
+      <ul id="items-list" class="items"></ul>
+    </section>
+
+    <p id="message" class="message" role="status"></p>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
